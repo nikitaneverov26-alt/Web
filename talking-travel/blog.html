@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello Switzerland! | Talking Travel Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="site-header">
+  <div class="container site-header__inner">
+    
+    <!-- Логотип слева -->
+    <a href="index.html" class="logo" aria-label="Talking Travel - на главную">
+      <img src="img/logo.svg" alt="Talking Travel" width="120" height="40">
+    </a>
+    
+    <!-- Обертка для меню и иконок справа -->
+    <div class="site-header__nav-wrapper">
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link is-active">Home</a></li>
+          <li><a href="#" class="site-nav__link">Story</a></li>
+          <li><a href="#" class="site-nav__link">Gallery</a></li>
+          <li><a href="#" class="site-nav__link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="icon-btn" aria-label="Поиск">
+          <img src="img/icon-search.svg" alt="" width="20" height="20">
+        </button>
+        <button class="icon-btn" aria-label="Профиль">
+          <img src="img/icon-profile.svg" alt="" width="20" height="20">
+        </button>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+  <main>
+    <article class="blog-article container">
+      <header class="article-header">
+        <p class="section-label">Featured destination</p>
+        <h1 class="section-title">Hello Switzerland!</h1>
+        
+        <div class="article-meta">
+          <img src="img/author-avatar.jpg" alt="Аватар автора" width="40" height="40">
+          <span>Daniel Stewart</span>
+          <time datetime="2022-08-15">15/08/2022</time>
+        </div>
+      </header>
+
+      <div class="article-hero">
+        <img src="img/article-hero.jpg" alt="Панорама Маттерхорна" width="800" height="450">
+        <!-- Имитация кнопки play на видео -->
+        <button class="btn btn--primary" style="position: absolute; bottom: 20px; right: 20px; border-radius: 50%; width: 60px; height: 60px; padding: 0;" aria-label="Смотреть видео">
+          <img src="img/icon-play.svg" alt="" width="24" height="24" style="filter: brightness(0) invert(1);">
+        </button>
+      </div>
+
+      <div class="article-content">
+        <h2>Our Swiss adventure story</h2>
+        <p>Location: Zermatt is a charming Swiss town located in the Alps. The Matterhorn, with its iconic pointed peak, is the highlight of this picturesque destination. Zermatt is a car-free town, which makes it even more peaceful and relaxing.</p>
+        
+        <blockquote>
+          "One of the best hikes we've done so far..."
+        </blockquote>
+        
+        <p>As one of the alpine countries, Switzerland is characterized by its mountains. The country is a popular destination for tourists, especially winter sports fans. Switzerland is a wonderful combination of high mountains, beautiful lakes and green valleys.</p>
+
+        <div class="article-gallery">
+          <img src="img/gallery-1.jpg" alt="Горные пейзажи" width="250" height="350" loading="lazy">
+          <img src="img/gallery-2.jpg" alt="Горные пейзажи" width="250" height="350" loading="lazy">
+          <img src="img/gallery-3.jpg" alt="Горные пейзажи" width="250" height="350" loading="lazy">
+        </div>
+
+        <h2>Highlights</h2>
+        <p>The trip is worth it — here are the highlights of our journey...</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2022, Talking Travel. All Rights Reserved.</p>
+      <nav aria-label="Навигация в подвале">
+        <ul class="site-footer__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

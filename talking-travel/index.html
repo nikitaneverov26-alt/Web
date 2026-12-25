@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talking Travel | Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="site-header">
+  <div class="container site-header__inner">
+    
+    <!-- Логотип слева -->
+    <a href="index.html" class="logo" aria-label="Talking Travel - на главную">
+      <img src="img/logo.svg" alt="Talking Travel" width="120" height="40">
+    </a>
+    
+    <!-- Обертка для меню и иконок справа -->
+    <div class="site-header__nav-wrapper">
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link is-active">Home</a></li>
+          <li><a href="#" class="site-nav__link">Story</a></li>
+          <li><a href="#" class="site-nav__link">Gallery</a></li>
+          <li><a href="#" class="site-nav__link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="icon-btn" aria-label="Поиск">
+          <img src="img/icon-search.svg" alt="" width="20" height="20">
+        </button>
+        <button class="icon-btn" aria-label="Профиль">
+          <img src="img/icon-profile.svg" alt="" width="20" height="20">
+        </button>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <h1 id="hero-title" class="hero__title">
+          Let’s <span class="text-accent">talk about</span> your next trip!
+        </h1>
+        <p class="hero__text">Share your favorite travel destination and we will feature it in our next blog!</p>
+        <div class="hero__actions">
+          <a href="#join" class="btn btn--primary">Share your story</a>
+          <button type="button" class="btn btn--secondary">
+            <img class="play-icon" src="img/icon-play.svg" alt="" width="36" height="36">
+            Watch highlights
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Destination -->
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="container featured__inner">
+        <img src="img/featured-mountain.jpg" alt="Человек стоит на фоне заснеженной горы" class="featured__img" width="600" height="400" loading="lazy">
+        <div class="featured__content">
+          <p class="section-label">Featured destination</p>
+          <h2 id="featured-title" class="section-title">Our swiss adventure blog</h2>
+          <p>Visiting the swiss alps? Want to know the requirements on travelling to Switzerland during the pandemic? Our blog might help!</p>
+          <a href="blog.html" class="link-play">
+            <img class="play-icon" src="img/icon-play-accent.svg" alt="" width="36" height="36">
+            Watch Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Adventures Grid -->
+    <section class="adventures" aria-labelledby="adventures-title">
+      <div class="container">
+        <div class="text-center">
+          <p class="section-label">Join our adventures</p>
+          <h2 id="adventures-title" class="section-title">Discover the world with us</h2>
+        </div>
+        
+        <ul class="card-grid">
+          <li>
+            <article class="destination-card">
+              <img src="img/card-iceland.jpg" alt="Пейзаж Исландии" width="260" height="250" loading="lazy">
+              <div class="destination-card__info">
+                <h3 class="destination-card__title">Iceland</h3>
+                <a href="#" class="destination-card__link">Discover</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="destination-card">
+              <img src="img/card-italy.jpg" alt="Пейзаж Италии" width="260" height="250" loading="lazy">
+              <div class="destination-card__info">
+                <h3 class="destination-card__title">Italy</h3>
+                <a href="#" class="destination-card__link">Discover</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="destination-card">
+              <img src="img/card-dubai.jpg" alt="Пейзаж Дубая" width="260" height="250" loading="lazy">
+              <div class="destination-card__info">
+                <h3 class="destination-card__title">Dubai</h3>
+                <a href="#" class="destination-card__link">Discover</a>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="destination-card">
+              <img src="img/card-patagonia.jpg" alt="Пейзаж Патагонии" width="260" height="250" loading="lazy">
+              <div class="destination-card__info">
+                <h3 class="destination-card__title">Patagonia</h3>
+                <a href="#" class="destination-card__link">Discover</a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Join Section -->
+    <section class="join-section" id="join" aria-labelledby="join-title">
+      <div class="container">
+        <div class="text-center">
+          <p class="section-label">Let's build a community</p>
+          <h2 id="join-title" class="section-title">Join our next destination</h2>
+        </div>
+        
+        <form class="join-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="destination-name">Destination name</label>
+            <input type="text" id="destination-name" name="destination" placeholder="Destination name" required>
+          </div>
+          <div class="form-group">
+            <label for="country">Country of Destination</label>
+            <select id="country" name="country">
+              <option value="">Select a country</option>
+              <option value="norway">Norway</option>
+              <option value="germany">Germany</option>
+              <option value="italy">Italy</option>
+              <option value="spain">Spain</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="category">Shooting category</label>
+            <select id="category" name="category">
+              <option value="">Select category</option>
+              <option value="nature">Nature</option>
+              <option value="city">City</option>
+              <option value="portrait">Portrait</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="description">Describe what kind of photos you want to focus on</label>
+            <textarea id="description" name="description" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Recent Stories -->
+    <section class="recent-stories" aria-labelledby="stories-title">
+      <div class="container">
+        <div class="text-center">
+          <p class="section-label">Catch up to our posts</p>
+          <h2 id="stories-title" class="section-title">Recent story entries</h2>
+        </div>
+        
+        <div class="story-grid">
+          <article class="story-card story-card--featured">
+            <img src="img/story-zermatt.jpg" alt="Гора Маттерхорн в Церматте" width="600" height="400" loading="lazy">
+            <div class="story-card__content">
+              <h3 class="story-card__title">Zermatt, Switzerland</h3>
+              <p class="story-card__text">Marvel at the beauty of the iconic Matterhorn. Find the best places to stay that has the best views of the peak.</p>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="img/story-tuscany.jpg" alt="Пейзажи Тосканы" width="300" height="200" loading="lazy">
+            <div class="story-card__content">
+              <h3 class="story-card__title">Tuscany, Italy</h3>
+              <p class="story-card__text">The amazing Tuscany is famous for its landscapes, traditions, history, artistic legacy and influence on high culture.</p>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="img/story-kyoto.jpg" alt="Улицы Киото" width="300" height="200" loading="lazy">
+            <div class="story-card__content">
+              <h3 class="story-card__title">Kyoto, Japan</h3>
+              <p class="story-card__text">Kyoto is famous for its temples, gardens, Shinto shrines and wooden houses. It's time to visit Kyoto.</p>
+            </div>
+          </article>
+          <article class="story-card">
+            <img src="img/story-lofoten.jpg" alt="Лофотенские острова" width="300" height="200" loading="lazy">
+            <div class="story-card__content">
+              <h3 class="story-card__title">Lofoten Islands, Norway</h3>
+              <p class="story-card__text">Featuring serene scenes beyond the Arctic. This astonishing island is a perfect for your next postcard.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2022, Talking Travel. All Rights Reserved.</p>
+      <nav aria-label="Навигация в подвале">
+        <ul class="site-footer__list">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
