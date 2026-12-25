@@ -1,0 +1,80 @@
+{
+  "lists": [
+    {
+      "id": "inbox",
+      "title": "Входящие",
+      "createdAt": 1758790000000
+    },
+    {
+      "id": "personal",
+      "title": "Личное",
+      "createdAt": 1758790100000
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "listId": "inbox",
+      "title": "Спланировать неделю",
+      "description": "Собрать основные задачи и расставить приоритеты.",
+      "done": false,
+      "createdAt": 1758790200000,
+      "subtasks": [
+        {
+          "id": "sub-1",
+          "title": "Проверить календарь",
+          "done": true
+        },
+        {
+          "id": "sub-2",
+          "title": "Выбрать главные цели",
+          "done": false
+        }
+      ],
+      "priority": "high",
+      "dueDate": "2025-09-28"
+    },
+    {
+      "id": "task-2",
+      "listId": "inbox",
+      "title": "Подготовить проект",
+      "description": "Продумать структуру и следующий шаг.",
+      "done": false,
+      "createdAt": 1758790300000,
+      "subtasks": [],
+      "priority": "low",
+      "dueDate": null
+    },
+    {
+      "id": "task-3",
+      "listId": "personal",
+      "title": "Купить продукты",
+      "description": "Составить список покупок.",
+      "done": true,
+      "createdAt": 1758790400000,
+      "subtasks": []
+    },
+    {
+      "id": "task-4",
+      "listId": "inbox",
+      "title": "Проверить сборку",
+      "description": "Запустить проверку типов и линтер.",
+      "done": false,
+      "createdAt": 1758790500000,
+      "subtasks": [],
+      "priority": "medium",
+      "dueDate": "2027-01-15"
+    },
+    {
+      "id": "task-5",
+      "listId": "inbox",
+      "title": "Обновить заметки",
+      "description": "Собрать итоги предыдущего занятия.",
+      "done": true,
+      "createdAt": 1758790600000,
+      "subtasks": [],
+      "priority": "high",
+      "dueDate": "2025-09-27"
+    }
+  ]
+}
