@@ -1,0 +1,320 @@
+/* ===== токены ===== */
+:root {
+  --color-bg: #1b1a17;
+  --color-surface: #1f1e1b;
+  --color-surface-2: #2b2a26;
+  --color-accent-dark: #a35709;
+  --color-accent: #ff8303;
+  --color-text: #f0e3ca;
+  --color-muted: #a39a89;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+
+  --radius-s: 4px;
+  --radius-m: 8px;
+
+  --font: "Roboto", "Segoe UI", system-ui, sans-serif;
+}
+
+/* ===== база ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+button, input, textarea { font: inherit; color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* ===== страница ===== */
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: var(--space-4);
+}
+
+.app__title {
+  margin: 0 0 var(--space-4);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+/* ===== форма добавления ===== */
+.add-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--space-2);
+}
+
+.add-form__fields {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+input[type="text"], textarea {
+  width: 100%;
+  background: var(--color-surface);
+  border: 1px solid var(--color-accent-dark);
+  border-radius: var(--radius-s);
+  padding: var(--space-2) var(--space-3);
+}
+
+input[type="text"]::placeholder, textarea::placeholder { color: var(--color-muted); }
+
+input[aria-invalid="true"] { border-color: #ff5a3c; }
+
+.add-form__button {
+  width: 64px;
+  background: var(--color-surface);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-m);
+  color: var(--color-accent);
+  font-size: 36px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.add-form__button:hover { background: var(--color-surface-2); }
+
+.add-form__error {
+  grid-column: 1 / -1;
+  margin: 0;
+  min-height: 1.4em;
+  color: #ff8a70;
+  font-size: 14px;
+}
+
+/* ===== список ===== */
+.task-list {
+  list-style: none;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.task__card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-m);
+  padding: var(--space-2) var(--space-3);
+}
+
+.task--open .task__card { background: var(--color-surface-2); }
+
+.task__main {
+  flex: 1;
+  min-width: 0;               /* чтобы длинный текст не распирал строку */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: var(--space-1) 0;
+  background: none;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.task__title {
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.task__body {
+  font-size: 13px;
+  color: var(--color-muted);
+  overflow-wrap: anywhere;
+}
+
+.task__body:empty { display: none; }
+
+.task--done .task__title {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* свой флажок в цветах макета */
+.task__check {
+  appearance: none;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-s);
+  background: var(--color-bg);
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+}
+
+.task__check:checked::after {
+  content: "✓";
+  color: var(--color-accent);
+  font-size: 15px;
+  line-height: 1;
+}
+
+.task__info {
+  margin: var(--space-2) 0 0;
+  padding: 0 var(--space-1);
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.task__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+/* ===== кнопки-иконки ===== */
+.icon-btn {
+  flex: none;
+  display: grid;
+  place-content: center;
+  width: 32px;
+  height: 32px;
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-accent-dark);
+  border-radius: var(--radius-s);
+  color: var(--color-text);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.icon-btn--danger { color: var(--color-accent); background: var(--color-surface); }
+.icon-btn:hover { border-color: var(--color-accent); }
+
+/* на сенсорных экранах область нажатия не меньше 44px */
+@media (pointer: coarse) {
+  .icon-btn { width: 44px; height: 44px; }
+  .task__check { width: 28px; height: 28px; }
+}
+
+/* ===== пустое состояние ===== */
+.empty {
+  margin: 64px 0 0;
+  text-align: center;
+  font-size: 20px;
+}
+
+.empty::before, .empty::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 2px;
+  margin: var(--space-3) auto;
+  background: var(--color-accent);
+}
+
+/* ===== кнопки текстовые ===== */
+.btn {
+  min-width: 64px;
+  min-height: 32px;
+  padding: var(--space-1) var(--space-3);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-s);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn:hover { background: var(--color-accent-dark); }
+
+@media (pointer: coarse) { .btn { min-height: 44px; } }
+
+/* ===== окна ===== */
+.dialog {
+  width: min(92vw, 420px);
+  padding: var(--space-5);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-accent-dark);
+  border-radius: var(--radius-m);
+}
+
+.dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
+
+.dialog__buttons {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.dialog--alert { border-top: 4px solid var(--color-accent-dark); text-align: center; }
+.dialog__text { margin: var(--space-4) 0 var(--space-5); }
+
+.edit-form { display: grid; gap: var(--space-3); }
+.edit-form textarea { resize: vertical; min-height: 200px; }
+
+.dialog--share {
+  margin: auto auto var(--space-4);
+  padding: var(--space-3);
+}
+
+.share {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.share__btn {
+  display: grid;
+  place-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--color-surface-2);
+  border: 0;
+  border-radius: 50%;
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.share__btn:hover { background: var(--color-accent-dark); }
+.dialog__close { display: block; margin: var(--space-3) auto 0; }
+
+@media (min-width: 768px) {
+  .app { padding: var(--space-5); }
+  .app__title { font-size: 28px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
